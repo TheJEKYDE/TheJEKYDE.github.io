@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecosystem Lab</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%232f5a2a'/><rect x='3' y='4' width='10' height='6' fill='%23c98500'/><rect x='10' y='2' width='2' height='3' fill='%23c98500'/></svg>" />
+    <script type="module" crossorigin src="./assets/index-BfmWm2Bl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Azg7USUs.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="logo"></span>Ecosystem&nbsp;Lab</div>
+      <div class="group">
+        <select id="scenario" title="Scenario"></select>
+        <button id="restart" class="ghost" title="Restart this scenario">↺ Restart</button>
+      </div>
+      <div class="group speeds">
+        <button id="play" class="primary" title="Play / pause (Space)">▶</button>
+        <button data-speed="10" title="1 day per second (1)">×1</button>
+        <button data-speed="50" title="(2)">×5</button>
+        <button data-speed="200" title="(3)">×20</button>
+        <button data-speed="1000" title="(4)">×100</button>
+        <button id="step" class="ghost" title="Advance one day">+1 day</button>
+      </div>
+      <div class="clock">
+        <div id="date">Year 1 · Spring</div>
+        <div id="dayline" class="sub">day 1</div>
+      </div>
+      <div class="weather">
+        <div id="temp">—</div>
+        <div id="rain" class="sub">—</div>
+      </div>
+      <div id="perf" class="perf sub"></div>
+    </header>
+    <main>
+      <section id="viewport">
+        <canvas id="world"></canvas>
+        <div id="question" class="question hidden"></div>
+        <div id="place" class="placebar"></div>
+        <div class="mapbar">
+          <label>View
+            <select id="overlay"></select>
+          </label>
+          <label title="Debug: home anchors and home range circles (all circles up to 150 animals, else only the selected animal)"><input type="checkbox" id="homeDebug"> Home ranges</label>
+          <label title="Lines from the selected animal's colony leader to every family member"><input type="checkbox" id="familyLines"> Connect all family members</label>
+          <div id="legend" class="legend"></div>
+          <label class="check"><input type="checkbox" id="follow" /> Follow selected</label>
+          <label class="check"><input type="checkbox" id="night" /> Night mode</label>
+        </div>
+        <div class="hint">Drag to pan · scroll to zoom · click an animal or a patch of land · Space = play/pause</div>
+        <div id="hover" class="hovercard hidden"></div>
+      </section>
+      <aside id="panel">
+        <nav class="tabs">
+          <button data-tab="overview" class="active">Overview</button>
+          <button data-tab="graphs">Graphs</button>
+          <button data-tab="inspect">Inspect</button>
+          <button data-tab="experiment">Experiment</button>
+          <button data-tab="diagnostics">Diagnostics</button>
+          <button data-tab="log">Log</button>
+        </nav>
+        <div class="tab active" id="tab-overview"></div>
+        <div class="tab" id="tab-graphs"></div>
+        <div class="tab" id="tab-inspect"><p class="muted">Click an animal (or a patch of land) in the world to inspect it.</p></div>
+        <div class="tab" id="tab-experiment"></div>
+        <div class="tab" id="tab-diagnostics"></div>
+        <div class="tab" id="tab-log"></div>
+      </aside>
+    </main>
+  </body>
+</html>

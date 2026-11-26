@@ -196,3 +196,10 @@ body[data-game="asteroid-miner"] {
 .gal-fig a:hover img { transform: scale(1.03); }
 .gal-fig figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.95rem; }
 @media (prefers-reduced-motion: reduce) { .gal-fig img { transition: none; } }
+
+body[data-game="ecosystem-lab"] {
+  --bg: #0f1d14; --ink: #e8f3df; --muted: #9db59a; --line: rgba(232, 243, 223, 0.16);
+  --accent: #8fd35f; --on-accent: #0f1d14; --panel: #17301f;
+}
+.tile-eco { background: #0f1d14; color: #e8f3df; box-shadow: inset 0 0 0 1px rgba(232, 243, 223, 0.14); }
+.shot-img.wide { aspect-ratio: 16 / 9; }
