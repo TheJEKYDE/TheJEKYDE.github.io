@@ -203,3 +203,9 @@ body[data-game="ecosystem-lab"] {
 }
 .tile-eco { background: #0f1d14; color: #e8f3df; box-shadow: inset 0 0 0 1px rgba(232, 243, 223, 0.14); }
 .shot-img.wide { aspect-ratio: 16 / 9; }
+
+body[data-game="kampen"] {
+  --bg: #1c1915; --ink: #efe6d6; --muted: #c9b79c; --line: rgba(239, 230, 214, 0.16);
+  --accent: #c9a77a; --on-accent: #1c1915; --panel: #2a241d;
+}
+.tile-kampen { background: #1c1915; color: #efe6d6; box-shadow: inset 0 0 0 1px rgba(239, 230, 214, 0.14); }
