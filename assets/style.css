@@ -174,11 +174,6 @@ html[lang="en"] [data-l="nl"], html[lang="nl"] [data-l="en"] { display: none !im
 .bold { font-weight: 700; }
 .ticks.one { columns: 1; }
 
-body[data-game="asteroid-miner"] {
-  --bg: #14102a; --ink: #efe9ff; --muted: #a79fc4; --line: rgba(239, 233, 255, 0.16);
-  --accent: #ffb347; --on-accent: #14102a; --panel: #1f1a3d;
-}
-.tile-rock { background: #14102a; color: #efe9ff; box-shadow: inset 0 0 0 1px rgba(239, 233, 255, 0.14); }
 .badge { display: inline-block; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 0.55rem 1.1rem; font-weight: 600; }
 
 /* screenshots with images */
