@@ -17,8 +17,6 @@ window.NEWS = [
 ];
 
 window.WIP = [
-  { game: "space-program", title: "Sound", status: "building", note: "Radio calls, alarms, engine rumble and music.",
-    nl: { title: "Geluid", note: "Radioberichten, alarmtonen, motorgerommel en muziek." } },
   { game: "space-program", title: "Android release", status: "planned", note: "Free on Android.",
     nl: { title: "Android-release", note: "Gratis op Android." } }
 ];
