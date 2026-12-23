@@ -4,6 +4,8 @@
 // Optional nl: { title, text } is used on the Dutch game pages.
 
 window.NEWS = [
+  { game: "space-program", date: "2026-12-23", kind: "update", title: "Fewer pauses, sharper choices", text: "Finished work no longer stops the clock, and proven rockets can go straight to the result. Waiting for better weather and asking Congress for more money now have a price. Launches, the Moon and splashdown have new light and effects.",
+    nl: { title: "Minder pauzes, scherpere keuzes", text: "Afgerond werk zet de klok niet meer stil en met een bewezen raket ga je direct naar de uitslag. Wachten op beter weer en meer geld vragen aan het Congres hebben nu een prijs. Lanceringen, de maan en de landing in zee hebben nieuw licht en nieuwe effecten." } },
   { game: "space-program", date: "2026-12-14", kind: "milestone", title: "Space Program Manager announced", text: "A space race management game, from the V-2 to the Moon landing, is in development.",
     nl: { title: "Space Program Manager aangekondigd", text: "Een managementspel over de ruimterace, van de V-2 tot de maanlanding, is in ontwikkeling." } },
   { game: "kampen", date: "2026-12-02", kind: "milestone", title: "Kampen c. 1650 is online", text: "Fly through a 3D reconstruction of Kampen on the IJssel in your browser.",
